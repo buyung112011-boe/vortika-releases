@@ -14,7 +14,4 @@ Aplikasi Windows untuk analisis airfoil, sayap, dan pesawat, berbahasa Indonesia
 1. Jalankan pemasangnya. Tidak perlu hak administrator.
 2. Pemasang belum bertanda tangan digital, jadi Windows dapat menampilkan peringatan SmartScreen. Bila berkasnya diunduh dari halaman ini, pilih **More info**, lalu **Run anyway**.
 
-SHA-256 versi 1.0.0:
-`4D2382D7C2B5644A0A59BB9FC407C843970481215B6C7F9B6AE246E46C67FD9E`
-
 Vortika adalah alat belajar dan rancangan awal. Lakukan pengujian sebelum mengambil keputusan keselamatan. Vortika tidak berafiliasi dengan XFLR5.

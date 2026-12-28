@@ -6,7 +6,7 @@
 
 Aplikasi Windows untuk analisis airfoil, sayap, dan pesawat, berbahasa Indonesia dan Inggris, dan berjalan tanpa internet.
 
-**[Unduh Pasang-Vortika-1.1.0.exe](https://github.com/buyung112011-boe/vortika-releases/releases/latest/download/Pasang-Vortika-1.1.0.exe)** (1,3 MB, Windows 10 atau 11, 64-bit)
+**[Unduh Pasang-Vortika-1.1.1.exe](https://github.com/buyung112011-boe/vortika-releases/releases/latest/download/Pasang-Vortika-1.1.1.exe)** (1,2 MB, Windows 10 atau 11, 64-bit)
 
 - **Gratis:** desain airfoil, analisis 2D, LLT dan VLM, ground effect, polar tipe 1, 2, 4, 5, trim, dan stabilitas.
 - **[Pro](https://aerodidaktika.com/software/vortika/), Rp99.000 per komputer:** VLM dengan stall non-linear, efek propeler, performa dan glide, diagram V-n, serta studi parameter.
@@ -22,7 +22,7 @@ Vortika adalah alat belajar dan rancangan awal. Lakukan pengujian sebelum mengam
 
 A Windows app for airfoil, wing, and aircraft analysis, in English and Indonesian. It runs offline.
 
-**[Download Pasang-Vortika-1.1.0.exe](https://github.com/buyung112011-boe/vortika-releases/releases/latest/download/Pasang-Vortika-1.1.0.exe)** (1.3 MB, Windows 10 or 11, 64-bit)
+**[Download Pasang-Vortika-1.1.1.exe](https://github.com/buyung112011-boe/vortika-releases/releases/latest/download/Pasang-Vortika-1.1.1.exe)** (1.2 MB, Windows 10 or 11, 64-bit)
 
 - **Free:** airfoil design, 2D analysis, LLT and VLM, ground effect, polar types 1, 2, 4, 5, trim, and stability.
 - **[Pro](https://aerodidaktika.com/en/software/vortika/), Rp99,000 per computer:** VLM with non-linear stall, propeller effects, performance and glide, V-n diagram, and parameter studies.
